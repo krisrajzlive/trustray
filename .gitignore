@@ -1,0 +1,4 @@
+trustray.secret
+data/
+output/
+__pycache__/
